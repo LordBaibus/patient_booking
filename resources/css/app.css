@@ -1,0 +1,109 @@
+
+@layer tailwind-base, primevue, tailwind-utilities;
+
+@layer tailwind-base {
+    @tailwind base;
+}
+
+@layer tailwind-utilities {
+    @tailwind components;
+    @tailwind utilities;
+}
+
+
+.fc {
+    --fc-event-bg-color: var(--p-primary-500);
+    --fc-event-border-color: var(--p-primary-500);
+    --fc-button-bg-color: var(--p-primary-600);
+    --fc-button-border-color: var(--p-primary-600);
+    --fc-button-hover-bg-color: var(--p-primary-800);
+    --fc-button-hover-border-color: var(--p-primary-800);
+    --fc-button-active-bg-color: var(--p-primary-800);
+    --fc-button-active-border-color: var(--p-primary-200);
+}
+
+.fc-timegrid-slot {
+    height: 42px !important;
+}
+
+.fc-timegrid-event {
+    cursor: pointer;
+}
+.fc-toolbar {
+    @apply gap-2 max-sm:flex-col;
+}
+.fc-toolbar-title {
+    @apply text-sm;
+}
+
+
+
+.btn {
+    @apply px-3 py-2 rounded-md font-medium leading-tight text-center;
+    @apply  cursor-pointer transition-colors duration-200;
+}
+
+.btn-outline {
+    @apply bg-transparent border text-primary border-primary duration-300;
+    @apply hover:bg-primary-200 hover:text-primary-emphasis;
+    @apply focus:bg-primary-200 focus:text-primary-emphasis outline-primary outline-offset-4;
+    @apply active:bg-primary-300;
+}
+
+.btn-text {
+    @apply bg-transparent text-primary;
+    @apply hover:bg-primary-200 hover:text-primary-emphasis;
+    @apply focus:bg-primary-200 focus:text-primary-emphasis outline-primary outline-offset-4;
+    @apply active:bg-primary-300;
+}
+
+.link {
+    @apply hover:underline focus:underline;
+}
+
+.link.primary {
+    @apply text-primary-emphasis-alt;
+}
+
+.btn-primary {
+    @apply bg-primary text-white;
+    @apply hover:bg-primary-600;
+    @apply focus:bg-primary-600 outline-primary-600 outline-offset-2;
+    @apply active:bg-primary-800;
+}
+
+.fc-license-message {
+    @apply hidden;
+}
+
+.fc-timegrid-slot {
+    height: 50px !important;
+    border-color: rgba(0,0,0,0.05);
+}
+
+.fc-timegrid-slot-lane {
+    background: transparent !important;
+}
+
+.fc-timegrid-col {
+    background: white;
+}
+
+.fc-timegrid-axis {
+    width: 60px !important;
+    font-size: 11px;
+    color: #6b7280;
+}
+
+.fc .fc-timegrid-event {
+    cursor: pointer;
+    border-radius: 8px;
+    padding: 2px 6px;
+    font-size: 12px;
+}
+
+
+
+
+
+
